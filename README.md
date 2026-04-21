@@ -1,3 +1,5 @@
+> Work in progress — designed as a portfolio project for quant finance and systems programming roles.
+
 # limit-order-book-cpp
 
 A modern C++ limit order book and matching engine focused on price-time priority, clean architecture, and reproducible builds.
